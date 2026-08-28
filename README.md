@@ -1,4 +1,4 @@
-NajaDuo is a dual BM1373 Open Source Bitcoin miner using [esp-miner](https://github.com/skot/esp-miner)
+BitaxeNajaDuo is a dual BM1373 Open Source Bitcoin miner using [esp-miner](https://github.com/skot/esp-miner)
 
 The BM1373 used in this design is suspected to be the ASIC used in the Antminer S23 series miners.
 
