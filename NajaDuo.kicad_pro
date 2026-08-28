@@ -545,7 +545,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "bitaxeNajaV2.kicad_pro",
+    "filename": "NajaDuo.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -585,7 +585,7 @@
       "plot": "Manufacturing Files/gerbers/",
       "pos_files": "../PnP/800x",
       "specctra_dsn": "",
-      "step": "bitaxeNajaV2.step",
+      "step": "NajaDuo.step",
       "svg": "",
       "vrml": ""
     },
@@ -784,8 +784,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "bitaxeNajaV2.kicad_sch",
-        "name": "bitaxeNajaV2",
+        "filename": "NajaDuo.kicad_sch",
+        "name": "NajaDuo",
         "uuid": "61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
       }
     ],
@@ -795,7 +795,7 @@
   "sheets": [
     [
       "61fe8d2c-9301-4ad9-8caf-c47acfa835b0",
-      "bitaxeNajaV2"
+      "NajaDuo"
     ],
     [
       "24036843-8461-4d4b-b738-f953c909ed6c",

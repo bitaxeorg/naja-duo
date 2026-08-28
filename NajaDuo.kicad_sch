@@ -5,7 +5,7 @@
 	(uuid "61fe8d2c-9301-4ad9-8caf-c47acfa835b0")
 	(paper "A4")
 	(title_block
-		(title "bitaxeNajaV2")
+		(title "NajaDuo")
 		(date "2026-06-18")
 		(rev "1201x")
 		(company "bitaxeorg")
@@ -1372,7 +1372,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID6")
 					(unit 1)
@@ -1459,7 +1459,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID5")
 					(unit 1)
@@ -1549,7 +1549,7 @@
 			(uuid "fbc22fd8-f611-49d8-9311-0a009fc47cad")
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H2")
 					(unit 1)
@@ -1639,7 +1639,7 @@
 			(uuid "9e1667e8-6bd5-47cb-bc34-6d796de5e393")
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H4")
 					(unit 1)
@@ -1729,7 +1729,7 @@
 			(uuid "5cbc2d8d-5c9f-444f-aa3a-5fe2f8a2e581")
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H3")
 					(unit 1)
@@ -1859,7 +1859,7 @@
 			(uuid "73df1f6a-fca6-4ee7-826e-034f5cd131e1")
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "J1")
 					(unit 1)
@@ -1946,7 +1946,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID8")
 					(unit 1)
@@ -2033,7 +2033,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID2")
 					(unit 1)
@@ -2123,7 +2123,7 @@
 			(uuid "80644af7-9b1b-4339-ba2d-44c98807606d")
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H1")
 					(unit 1)
@@ -2210,7 +2210,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID4")
 					(unit 1)
@@ -2297,7 +2297,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID1")
 					(unit 1)
@@ -2384,7 +2384,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID7")
 					(unit 1)
@@ -2471,7 +2471,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID3")
 					(unit 1)
@@ -2638,7 +2638,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "3")
 				)
@@ -2774,7 +2774,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "2")
 				)
@@ -2920,7 +2920,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "4")
 				)
@@ -3056,7 +3056,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNajaV2"
+			(project "NajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "5")
 				)
