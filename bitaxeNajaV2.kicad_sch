@@ -5,7 +5,7 @@
 	(uuid "61fe8d2c-9301-4ad9-8caf-c47acfa835b0")
 	(paper "A4")
 	(title_block
-		(title "bitaxeNaja")
+		(title "bitaxeNajaV2")
 		(date "2026-06-18")
 		(rev "1201x")
 		(company "bitaxeorg")
@@ -231,283 +231,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:GTHeatsink-5hole"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim yes)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "HS1"
-				(at 3.81 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "GTHeatsink-5hole"
-				(at 3.81 0.508 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "bitaxe:Heatsink-5hole-BitaxeGT"
-				(at 0.3048 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0.3048 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Heatsink"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "thermal heat temperature"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Heatsink_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GTHeatsink-5hole_0_1"
-				(polyline
-					(pts
-						(xy -0.3302 1.27) (xy -0.9652 1.27) (xy -0.9652 3.81) (xy -1.6002 3.81) (xy -1.6002 1.27) (xy -2.2352 1.27)
-						(xy -2.2352 3.81) (xy -2.8702 3.81) (xy -2.8702 0) (xy -0.9652 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3302 1.27) (xy -0.3302 3.81) (xy 0.3048 3.81) (xy 0.3048 1.27) (xy 0.9398 1.27) (xy 0.9398 3.81)
-						(xy 1.5748 3.81) (xy 1.5748 1.27) (xy 2.2098 1.27) (xy 2.2098 3.81) (xy 2.8448 3.81) (xy 2.8448 0)
-						(xy -0.9652 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -12.7) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GTHeatsink-5hole_1_1"
-				(pin input line
-					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -5.08 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -7.62 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -10.16 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 -12.7 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "bitaxe:XT30PW-M"
 			(pin_names
 				(offset 1.016)
@@ -517,8 +240,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -3.302 4.572 0)
+			(property "Reference" "J1"
+				(at 2.794 4.572 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -528,7 +251,7 @@
 				)
 			)
 			(property "Value" "XT30"
-				(at -0.254 10.668 0)
+				(at -1.778 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -537,7 +260,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bitaxe:XT30PW-M"
+			(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 				(at 0.254 -15.748 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -592,6 +315,28 @@
 					)
 				)
 			)
+			(property "LCSC" "C431092"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
@@ -627,9 +372,9 @@
 					)
 				)
 				(pin power_out line
-					(at -7.62 1.27 0)
+					(at -7.62 -2.54 0)
 					(length 3.81)
-					(name "+V"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -645,9 +390,9 @@
 					)
 				)
 				(pin power_out line
-					(at -7.62 -2.54 0)
+					(at -7.62 1.27 0)
 					(length 3.81)
-					(name "GND"
+					(name "+V"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -739,26 +484,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f62bc8c7-bab0-4780-8a58-60601d5c188a")
-	)
-	(no_connect
-		(at 48.26 165.1)
-		(uuid "52e4d37d-2cd4-448b-a20f-4063cb581758")
-	)
-	(no_connect
-		(at 48.26 172.72)
-		(uuid "54a02ab6-2501-4e68-b974-b99031787130")
-	)
-	(no_connect
-		(at 48.26 167.64)
-		(uuid "5da802bb-587b-4e24-9850-bcde01a6d1da")
-	)
-	(no_connect
-		(at 48.26 170.18)
-		(uuid "a5049217-1921-4a8d-b261-c29cedf35e66")
-	)
-	(no_connect
-		(at 48.26 162.56)
-		(uuid "b48117fe-331d-4ad9-8cdd-991db0e3a0e8")
 	)
 	(wire
 		(pts
@@ -1202,16 +927,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 116.84) (xy 102.87 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a967e56a-d70a-488d-87e7-926c1ad43245")
-	)
-	(wire
-		(pts
 			(xy 135.89 100.33) (xy 173.99 100.33)
 		)
 		(stroke
@@ -1521,14 +1236,14 @@
 		(uuid "c874f0af-30ed-4721-9dcd-e883f8f81ce6")
 	)
 	(label "5V"
-		(at 90.17 116.84 0)
+		(at 134.62 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f9fe26f1-4653-4232-b125-85aac42d8413")
+		(uuid "ea6466e7-66a7-422e-aa2e-9f42c59fc21c")
 	)
 	(global_label "GND"
 		(shape input)
@@ -1575,6 +1290,180 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 48.26 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08a43356-a253-4283-b546-81562681b76c")
+		(property "Reference" "FID6"
+			(at 50.8 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 50.8 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 48.26 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 48.26 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 48.26 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bitaxeNajaV2"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
+					(reference "FID6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 48.26 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15069c1d-0d1a-4c20-b528-99d636930363")
+		(property "Reference" "FID5"
+			(at 50.8 151.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 50.8 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 48.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bitaxeNajaV2"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
+					(reference "FID5")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -1660,7 +1549,7 @@
 			(uuid "fbc22fd8-f611-49d8-9311-0a009fc47cad")
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H2")
 					(unit 1)
@@ -1750,7 +1639,7 @@
 			(uuid "9e1667e8-6bd5-47cb-bc34-6d796de5e393")
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H4")
 					(unit 1)
@@ -1840,7 +1729,7 @@
 			(uuid "5cbc2d8d-5c9f-444f-aa3a-5fe2f8a2e581")
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H3")
 					(unit 1)
@@ -1880,7 +1769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:XT30PW-M"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 			(at 50.546 61.468 0)
 			(hide yes)
 			(show_name no)
@@ -1970,9 +1859,96 @@
 			(uuid "73df1f6a-fca6-4ee7-826e-034f5cd131e1")
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 48.26 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b6928e2-3f0e-4616-9ee4-99f3cbf0b5ff")
+		(property "Reference" "FID8"
+			(at 50.8 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 50.8 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 48.26 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 48.26 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 48.26 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bitaxeNajaV2"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
+					(reference "FID8")
 					(unit 1)
 				)
 			)
@@ -2012,7 +1988,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "bitaxe:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 27.94 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -2057,132 +2033,9 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "bitaxe:GTHeatsink-5hole")
-		(at 50.8 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "82ea7915-5dda-4046-a9b0-9102dbf98605")
-		(property "Reference" "HS1"
-			(at 54.61 156.972 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Heatsink"
-			(at 54.61 159.512 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bitaxe:Heatsink-5hole-BitaxeGT"
-			(at 51.1048 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 51.1048 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Heatsink"
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a97f3ca-1a50-4361-b993-036bfb30a7f9")
-		)
-		(pin "4"
-			(uuid "4a026c48-f9fb-4bd9-ae51-e4cb3aa36036")
-		)
-		(pin "5"
-			(uuid "7d232c39-6d97-45b6-a582-9b9ba08469cb")
-		)
-		(pin "2"
-			(uuid "19aa7109-2d5b-48bd-9ec2-37acd0f5003c")
-		)
-		(pin "3"
-			(uuid "ba2c6f81-2c1a-4fbd-837f-d92ce199e9cf")
-		)
-		(instances
-			(project "bitaxeNaja"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
-					(reference "HS1")
 					(unit 1)
 				)
 			)
@@ -2270,7 +2123,7 @@
 			(uuid "80644af7-9b1b-4339-ba2d-44c98807606d")
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "H1")
 					(unit 1)
@@ -2312,7 +2165,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "bitaxe:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 27.94 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -2357,9 +2210,183 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 27.94 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b59f5975-0a53-4923-b081-11847743b0bc")
+		(property "Reference" "FID1"
+			(at 30.48 151.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 30.48 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 27.94 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bitaxeNajaV2"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 48.26 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4de3ca1-2c56-444c-86a9-fb702d39a533")
+		(property "Reference" "FID7"
+			(at 50.8 163.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 50.8 166.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 48.26 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 48.26 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 48.26 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bitaxeNajaV2"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
+					(reference "FID7")
 					(unit 1)
 				)
 			)
@@ -2399,7 +2426,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "bitaxe:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 27.94 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -2444,7 +2471,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(reference "FID3")
 					(unit 1)
@@ -2508,16 +2535,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "5V" input
-			(at 102.87 116.84 180)
-			(uuid "8d37d5d8-6034-4dbe-a6ed-4e392ca97255")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "SMB_ALRT" output
@@ -2610,7 +2627,7 @@
 				(justify left)
 			)
 		)
-		(pin "5V_SWITCH" output
+		(pin "5V" output
 			(at 128.27 110.49 0)
 			(uuid "e42d5544-5d0c-4f31-9537-7d99c464cfac")
 			(effects
@@ -2621,7 +2638,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "3")
 				)
@@ -2757,7 +2774,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "2")
 				)
@@ -2892,7 +2909,7 @@
 				(justify right)
 			)
 		)
-		(pin "5V_SWITCH" input
+		(pin "5V" input
 			(at 173.99 50.8 180)
 			(uuid "ac53353c-ca2b-4a72-9841-4776b07d61c2")
 			(effects
@@ -2903,7 +2920,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "4")
 				)
@@ -3039,7 +3056,7 @@
 			)
 		)
 		(instances
-			(project "bitaxeNaja"
+			(project "bitaxeNajaV2"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
 					(page "5")
 				)

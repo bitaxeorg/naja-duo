@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.2,
-          "width": 0.2
+          "drill": 0.3,
+          "height": 0.4,
+          "width": 0.4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,15 +52,15 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.25,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
@@ -78,7 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "copper_sliver|130555206|143487057|00000000-0000-0000-0000-000000000000|F.Cu",
+          "hole_clearance|121011041|86028463|72e21c7f-559f-45c9-bc18-f3e1cf19422e|d5404142-1abd-44db-bda6-cbfd0c5b5d53",
+          ""
+        ],
+        [
+          "hole_clearance|121361041|109228463|4feaf112-d227-4d13-ac7a-80b053ce31f0|ca851c9f-3d9d-4efd-a42b-b45b773114f8",
           ""
         ]
       ],
@@ -541,7 +545,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "bitaxeNaja.kicad_pro",
+    "filename": "bitaxeNajaV2.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -581,7 +585,7 @@
       "plot": "Manufacturing Files/gerbers/",
       "pos_files": "../PnP/800x",
       "specctra_dsn": "",
-      "step": "bitaxeNaja.step",
+      "step": "bitaxeNajaV2.step",
       "svg": "",
       "vrml": ""
     },
@@ -593,7 +597,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "Manufacturing Files/BitaxeNaja BOM.csv",
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -697,6 +701,36 @@
           "label": "Sim.Pins",
           "name": "Sim.Pins",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer ",
+          "name": "Manufacturer ",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -750,18 +784,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "bitaxeNaja.kicad_sch",
-        "name": "bitaxeNaja",
+        "filename": "bitaxeNajaV2.kicad_sch",
+        "name": "bitaxeNajaV2",
         "uuid": "61fe8d2c-9301-4ad9-8caf-c47acfa835b0"
       }
     ],
-    "used_designators": "#FLG1-2,L1,NT2,NT5-6,TP31,U7,U15,HS1-2,#PWR3,C2-6,C9,C13-14,C19-23,C47,C50,C99-102,C106,C110-111,R39,R73",
+    "used_designators": "FB1-2,#PWR25-26,J8-9,C116-117,FID5-8",
     "variants": []
   },
   "sheets": [
     [
       "61fe8d2c-9301-4ad9-8caf-c47acfa835b0",
-      "bitaxeNaja"
+      "bitaxeNajaV2"
     ],
     [
       "24036843-8461-4d4b-b738-f953c909ed6c",
