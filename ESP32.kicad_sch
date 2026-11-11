@@ -3708,16 +3708,8 @@
 		(uuid "3e5b7a27-4323-4d5c-97e5-8ee1967b4333")
 	)
 	(no_connect
-		(at 85.09 104.14)
-		(uuid "47e32b22-6aa9-45f1-b0a3-bc47aed775b8")
-	)
-	(no_connect
 		(at 245.11 168.91)
 		(uuid "47fc1aa3-81bd-41db-a297-bf987fc71b5a")
-	)
-	(no_connect
-		(at 85.09 109.22)
-		(uuid "4a4acdf3-68db-4341-8b81-728e62b4dbb3")
 	)
 	(no_connect
 		(at 245.11 166.37)
@@ -5012,6 +5004,78 @@
 			(type default)
 		)
 		(uuid "fe588f72-7bcf-477d-a1e8-b66bd4811e0b")
+	)
+	(wire
+		(pts
+			(xy 85.09 104.14) (xy 31.75 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e0e55f4-58db-45d9-828e-87a4820ee4fd")
+	)
+	(hierarchical_label "FAN_TACH_MCU"
+		(shape input)
+		(at 31.75 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f57fe4b6-8399-4790-b00f-27df5aa857ea")
+	)
+	(wire
+		(pts
+			(xy 73.66 109.22) (xy 85.09 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e1778d4-6d72-4be2-ad04-8ef1402f25e6")
+	)
+	(label "FAN_PWM_N"
+		(at 73.66 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a8e4c2c-c85d-4eb9-a252-a9242a94162e")
+	)
+	(wire
+		(pts
+			(xy 31.75 114.3) (xy 48.26 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "757c9f45-bd59-4b2a-9c4b-6596485092b0")
+	)
+	(label "FAN_PWM_N"
+		(at 48.26 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4b9da15-2c14-4992-8fda-6746601691a9")
+	)
+	(hierarchical_label "FAN_PWM_N"
+		(shape output)
+		(at 31.75 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7252ab2d-cdd8-4fe2-875d-3e24c401fd9a")
 	)
 	(label "5V"
 		(at 43.18 63.5 180)

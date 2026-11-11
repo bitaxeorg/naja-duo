@@ -973,6 +973,66 @@
 		)
 		(uuid "fe6f5285-3ae3-4e62-be59-df6277152629")
 	)
+	(wire
+		(pts
+			(xy 123.19 143.51) (xy 123.19 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "937b0038-b058-44d1-ae35-c9dbbd89d900")
+	)
+	(wire
+		(pts
+			(xy 123.19 151.13) (xy 195.58 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d3a075f-7a5c-4b7d-abc2-165a1fbac460")
+	)
+	(wire
+		(pts
+			(xy 195.58 151.13) (xy 195.58 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "577fc07d-8b66-4820-aa75-a081c188d345")
+	)
+	(wire
+		(pts
+			(xy 125.73 143.51) (xy 125.73 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce00171b-1641-4a9b-9cbd-f44f1b3b6641")
+	)
+	(wire
+		(pts
+			(xy 125.73 147.32) (xy 191.77 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f1076d-c255-4deb-8655-058d3ee12a36")
+	)
+	(wire
+		(pts
+			(xy 191.77 147.32) (xy 191.77 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c4e3543-5b3e-433e-b237-41a4f0c9e178")
+	)
 	(label "3V3"
 		(at 90.17 120.65 0)
 		(effects
@@ -2329,7 +2389,7 @@
 	)
 	(sheet
 		(at 102.87 92.71)
-		(size 25.4 35.56)
+		(size 25.4 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2355,7 +2415,7 @@
 			)
 		)
 		(property "Sheetfile" "ESP32.kicad_sch"
-			(at 102.87 128.8546 0)
+			(at 102.87 144.0946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2363,6 +2423,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "FAN_PWM_N" output
+			(at 123.19 143.51 270)
+			(uuid "b083c0f5-d9c6-4904-abf9-7f044464404e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_TACH_MCU" input
+			(at 125.73 143.51 270)
+			(uuid "0d27571f-8180-4d6b-a135-a8dd7db877db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "SDA" input
@@ -2771,6 +2851,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "FAN_PWM_N" input
+			(at 195.58 128.27 270)
+			(uuid "e1e91a90-3ce1-4ad6-a54c-56d91b274980")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_TACH_MCU" output
+			(at 191.77 128.27 270)
+			(uuid "d7c83591-e4a3-47a2-a059-e79524a28403")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "3V3" input
