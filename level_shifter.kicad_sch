@@ -1970,6 +1970,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Forward A1 -> A2 (CI, NRSTI, BI): Vout = Vin + GND_HI\nReverse A2 -> A1 (RI): Vout = Vin - GND_HI\nGND_HI = ASIC stack midpoint, GND_LO = board GND\nU17 runs from 3V3: TLV3544 needs 2.5 V minimum and\nits outputs must reach GND_HI + 1.2 V"
+		(exclude_from_sim no)
+		(at 190.5 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "646b70e3-844e-403b-a93c-14aaffdf132a")
+	)
 	(text "OPAMP Bypass"
 		(exclude_from_sim no)
 		(at 210.82 72.39 0)
@@ -2835,7 +2846,7 @@
 		)
 		(uuid "0144db63-3b87-4af3-9213-c1b83db5f72d")
 	)
-	(label "GND_HI"
+	(label "GND_LO"
 		(at 109.22 120.65 0)
 		(effects
 			(font
@@ -2855,7 +2866,7 @@
 		)
 		(uuid "2e8199ef-26b6-4bb8-be2c-c3c7a008b9e0")
 	)
-	(label "GND_HI"
+	(label "GND_LO"
 		(at 109.22 60.96 0)
 		(effects
 			(font
@@ -2865,7 +2876,7 @@
 		)
 		(uuid "30aa2fb2-bc30-41b8-b508-e7f62bb17dbd")
 	)
-	(label "VDD_HI"
+	(label "3V3"
 		(at 208.28 53.34 0)
 		(effects
 			(font
@@ -2915,7 +2926,7 @@
 		)
 		(uuid "6a550aa8-4308-421f-901d-98b0ad217f14")
 	)
-	(label "VDD_HI"
+	(label "GND_HI"
 		(at 109.22 66.04 0)
 		(effects
 			(font
@@ -2925,7 +2936,7 @@
 		)
 		(uuid "85aef953-07bd-4a9a-b951-56bd1c4cf020")
 	)
-	(label "GND_HI"
+	(label "GND_LO"
 		(at 109.22 91.44 0)
 		(effects
 			(font
@@ -2955,7 +2966,7 @@
 		)
 		(uuid "bed6802e-ace9-4a1a-93d8-da29a99f51be")
 	)
-	(label "VDD_HI"
+	(label "GND_HI"
 		(at 109.22 125.73 0)
 		(effects
 			(font
@@ -2965,7 +2976,7 @@
 		)
 		(uuid "cb2dcde9-da1d-4c35-81b5-b770f9b444f4")
 	)
-	(label "VDD_HI"
+	(label "3V3"
 		(at 149.86 54.61 180)
 		(effects
 			(font
@@ -2975,7 +2986,7 @@
 		)
 		(uuid "d5551d4f-bfe3-4f87-ba32-0e9f23db8408")
 	)
-	(label "VDD_HI"
+	(label "GND_HI"
 		(at 109.22 96.52 0)
 		(effects
 			(font
@@ -2996,7 +3007,7 @@
 		)
 		(uuid "04b639a9-2995-4d81-8df1-4c0c726f80f7")
 	)
-	(hierarchical_label "VDD_HI"
+	(hierarchical_label "3V3"
 		(shape input)
 		(at 149.86 54.61 0)
 		(effects
@@ -3042,7 +3053,7 @@
 	)
 	(hierarchical_label "GND_HI"
 		(shape input)
-		(at 109.22 60.96 180)
+		(at 109.22 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)

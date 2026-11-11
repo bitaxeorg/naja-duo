@@ -7989,6 +7989,17 @@
 			)
 		)
 	)
+	(hierarchical_label "PGOOD"
+		(shape output)
+		(at 54.61 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "45b1ee4f-e369-4fe8-a2d6-0e8dd0c9d8d0")
+	)
 	(hierarchical_label "VDD"
 		(shape output)
 		(at 240.03 63.5 0)
