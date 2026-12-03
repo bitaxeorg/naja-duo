@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "551b6106-d015-4505-85b2-5a55573752f4")
 	(paper "A3")
 	(title_block
@@ -7989,17 +7989,6 @@
 			)
 		)
 	)
-	(hierarchical_label "PGOOD"
-		(shape output)
-		(at 54.61 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "45b1ee4f-e369-4fe8-a2d6-0e8dd0c9d8d0")
-	)
 	(hierarchical_label "VDD"
 		(shape output)
 		(at 240.03 63.5 0)
@@ -8021,6 +8010,17 @@
 			(justify left)
 		)
 		(uuid "0de6f603-c035-4cf7-9cb6-79fc20bf3bd1")
+	)
+	(hierarchical_label "PGOOD"
+		(shape output)
+		(at 54.61 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "45b1ee4f-e369-4fe8-a2d6-0e8dd0c9d8d0")
 	)
 	(hierarchical_label "SMB_ALRT"
 		(shape output)

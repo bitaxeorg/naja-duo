@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "f2476397-85e4-4625-a58a-f306abb5af20")
 	(paper "A4")
 	(title_block
@@ -1920,6 +1920,7 @@
 					)
 				)
 			)
+			(symbol "ESP32-S3-WROOM-1_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "bitaxe:SFV30R-4STE1HLF"
@@ -2626,6 +2627,7 @@
 					)
 				)
 			)
+			(symbol "SFV30R-4STE1HLF_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "bitaxe:SWITCH-SPST"
@@ -3877,6 +3879,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 104.14) (xy 31.75 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e0e55f4-58db-45d9-828e-87a4820ee4fd")
+	)
+	(wire
+		(pts
 			(xy 245.11 118.11) (xy 266.7 118.11)
 		)
 		(stroke
@@ -4337,6 +4349,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 114.3) (xy 48.26 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "757c9f45-bd59-4b2a-9c4b-6596485092b0")
+	)
+	(wire
+		(pts
 			(xy 73.66 86.36) (xy 85.09 86.36)
 		)
 		(stroke
@@ -4354,6 +4376,16 @@
 			(type default)
 		)
 		(uuid "79f502db-d29e-4347-bc2a-cf9610e2969b")
+	)
+	(wire
+		(pts
+			(xy 73.66 109.22) (xy 85.09 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e1778d4-6d72-4be2-ad04-8ef1402f25e6")
 	)
 	(wire
 		(pts
@@ -5005,78 +5037,6 @@
 		)
 		(uuid "fe588f72-7bcf-477d-a1e8-b66bd4811e0b")
 	)
-	(wire
-		(pts
-			(xy 85.09 104.14) (xy 31.75 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e0e55f4-58db-45d9-828e-87a4820ee4fd")
-	)
-	(hierarchical_label "FAN_TACH_MCU"
-		(shape input)
-		(at 31.75 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f57fe4b6-8399-4790-b00f-27df5aa857ea")
-	)
-	(wire
-		(pts
-			(xy 73.66 109.22) (xy 85.09 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e1778d4-6d72-4be2-ad04-8ef1402f25e6")
-	)
-	(label "FAN_PWM_N"
-		(at 73.66 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a8e4c2c-c85d-4eb9-a252-a9242a94162e")
-	)
-	(wire
-		(pts
-			(xy 31.75 114.3) (xy 48.26 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "757c9f45-bd59-4b2a-9c4b-6596485092b0")
-	)
-	(label "FAN_PWM_N"
-		(at 48.26 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a4b9da15-2c14-4992-8fda-6746601691a9")
-	)
-	(hierarchical_label "FAN_PWM_N"
-		(shape output)
-		(at 31.75 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7252ab2d-cdd8-4fe2-875d-3e24c401fd9a")
-	)
 	(label "5V"
 		(at 43.18 63.5 180)
 		(effects
@@ -5447,6 +5407,16 @@
 		)
 		(uuid "798766de-b549-470d-937b-636322986a2b")
 	)
+	(label "FAN_PWM_N"
+		(at 73.66 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a8e4c2c-c85d-4eb9-a252-a9242a94162e")
+	)
 	(label "LCD_D1"
 		(at 245.11 128.27 0)
 		(effects
@@ -5526,6 +5496,16 @@
 			(justify left bottom)
 		)
 		(uuid "97a0cc66-9e04-4ff2-b228-631bde366d70")
+	)
+	(label "FAN_PWM_N"
+		(at 48.26 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4b9da15-2c14-4992-8fda-6746601691a9")
 	)
 	(label "TP_INT"
 		(at 245.11 171.45 0)
@@ -5816,6 +5796,17 @@
 		)
 		(uuid "6da149f6-87d4-4069-8a68-0d8886cd7a90")
 	)
+	(hierarchical_label "FAN_PWM_N"
+		(shape output)
+		(at 31.75 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7252ab2d-cdd8-4fe2-875d-3e24c401fd9a")
+	)
 	(hierarchical_label "TX_3V3"
 		(shape input)
 		(at 26.67 46.99 180)
@@ -5870,6 +5861,17 @@
 			(justify right)
 		)
 		(uuid "e2343dcd-acff-4f29-84ce-e85207f577cc")
+	)
+	(hierarchical_label "FAN_TACH_MCU"
+		(shape input)
+		(at 31.75 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f57fe4b6-8399-4790-b00f-27df5aa857ea")
 	)
 	(symbol
 		(lib_id "bitaxe:SWITCH-SPST")

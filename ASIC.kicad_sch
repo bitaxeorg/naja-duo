@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "0ac5dbfe-214a-4efe-98f6-b7ee8a2ea6e9")
 	(paper "A3")
 	(title_block
@@ -2678,6 +2678,7 @@
 					)
 				)
 			)
+			(symbol "SN74AXC4T774PWR_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "bitaxe:oscillator"
@@ -2826,6 +2827,7 @@
 					)
 				)
 			)
+			(symbol "oscillator_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "power:PWR_FLAG"
@@ -2941,6 +2943,7 @@
 					)
 				)
 			)
+			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -2973,6 +2976,17 @@
 			)
 		)
 		(uuid "89fb9e1b-6ded-4132-9c28-9e14e9c564de")
+	)
+	(text "INV_CLKO strap (bitaxeNaja issue #4)\nPIN_MODE low (R->L): 1k to domain GND\nPIN_MODE float (L->R): leave floating"
+		(exclude_from_sim no)
+		(at 100.33 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9f7e99a1-d7a9-4b69-ac87-1078ded600fb")
 	)
 	(text "0.8V LDO"
 		(exclude_from_sim no)
@@ -3011,12 +3025,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a96d28b-330e-4d8c-ae4f-af7460b8dfc4")
-	)
-	(junction
-		(at 228.6 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0efcc532-0135-48a9-a024-6aece9fc0f31")
 	)
 	(junction
 		(at 271.78 82.55)
@@ -3229,12 +3237,6 @@
 		(uuid "581db99e-395b-4d75-b84f-8016d8dbd5b9")
 	)
 	(junction
-		(at 228.6 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "58ca07ba-0178-4494-8d25-8357d06556ed")
-	)
-	(junction
 		(at 199.39 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3313,6 +3315,12 @@
 		(uuid "74ad3b48-2e4c-451e-bcb2-d34f52b9172a")
 	)
 	(junction
+		(at 161.29 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77ca40aa-1c16-4216-8f3b-4f30d9359ca2")
+	)
+	(junction
 		(at 369.57 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3341,18 +3349,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82931c33-8731-4507-a4d6-5d8e3a0e39bc")
-	)
-	(junction
-		(at 228.6 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8328306f-fe7c-4ef1-91c2-ec5352789794")
-	)
-	(junction
-		(at 228.6 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "84a034b5-3fd7-44ac-8b5d-c3bd155da8d8")
 	)
 	(junction
 		(at 196.85 167.64)
@@ -3571,85 +3567,20 @@
 		(uuid "fb3bf15f-a9d9-4950-995e-3ada740d1fad")
 	)
 	(no_connect
-		(at 214.63 201.93)
-		(uuid "eb074451-2851-4183-be2d-e6b84433a864")
+		(at 179.07 90.17)
+		(uuid "029b24d9-7f12-4a39-9c8a-f42b9f15c5b2")
 	)
 	(no_connect
 		(at 214.63 204.47)
 		(uuid "05a2f915-890d-49e1-b805-f70ed0783b0f")
 	)
 	(no_connect
-		(at 214.63 92.71)
-		(uuid "48c80f7a-075e-4de7-867f-d98a5cd41590")
-	)
-	(no_connect
 		(at 214.63 95.25)
 		(uuid "185fb593-2bcf-42c0-baf0-a1b0f571e548")
 	)
 	(no_connect
-		(at 179.07 207.01)
-		(uuid "dba05fcf-4e76-41a3-bb06-599b8c59dc71")
-	)
-	(junction
-		(at 161.29 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77ca40aa-1c16-4216-8f3b-4f30d9359ca2")
-	)
-	(wire
-		(pts
-			(xy 179.07 97.79) (xy 152.4 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "588b1c09-7387-4628-b931-bc159f217fd8")
-	)
-	(wire
-		(pts
-			(xy 152.4 97.79) (xy 152.4 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f46121be-eee3-4f77-a908-845fbec01ee4")
-	)
-	(wire
-		(pts
-			(xy 152.4 115.57) (xy 152.4 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1d1b525-d9fd-4b25-aa3c-a5dfce91fa39")
-	)
-	(wire
-		(pts
-			(xy 152.4 121.92) (xy 161.29 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b112d599-c51e-47ab-8dda-7f04c7fc44e6")
-	)
-	(text "INV_CLKO strap (bitaxeNaja issue #4)\nPIN_MODE low (R->L): 1k to domain GND\nPIN_MODE float (L->R): leave floating"
-		(exclude_from_sim no)
-		(at 100.33 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9f7e99a1-d7a9-4b69-ac87-1078ded600fb")
-	)
-	(no_connect
-		(at 179.07 90.17)
-		(uuid "029b24d9-7f12-4a39-9c8a-f42b9f15c5b2")
+		(at 214.63 92.71)
+		(uuid "48c80f7a-075e-4de7-867f-d98a5cd41590")
 	)
 	(no_connect
 		(at 87.63 186.69)
@@ -3666,6 +3597,14 @@
 	(no_connect
 		(at 179.07 80.01)
 		(uuid "c4e16e76-1d72-4902-8360-b2c76ad64212")
+	)
+	(no_connect
+		(at 179.07 207.01)
+		(uuid "dba05fcf-4e76-41a3-bb06-599b8c59dc71")
+	)
+	(no_connect
+		(at 214.63 201.93)
+		(uuid "eb074451-2851-4183-be2d-e6b84433a864")
 	)
 	(wire
 		(pts
@@ -3769,7 +3708,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 157.48) (xy 237.49 157.48)
+			(xy 219.71 157.48) (xy 237.49 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3886,16 +3825,6 @@
 			(type default)
 		)
 		(uuid "0dbdee4a-2f19-4fe3-88d1-31c1576633cf")
-	)
-	(wire
-		(pts
-			(xy 228.6 39.37) (xy 219.71 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ffee5d9-b623-4f28-b426-e68799213a63")
 	)
 	(wire
 		(pts
@@ -4116,16 +4045,6 @@
 			(type default)
 		)
 		(uuid "1d71fa36-e660-404a-9239-4a0bdb3dc03d")
-	)
-	(wire
-		(pts
-			(xy 228.6 154.94) (xy 228.6 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1db82193-0ef8-42f3-a2d6-e4eb6620a364")
 	)
 	(wire
 		(pts
@@ -4609,16 +4528,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 39.37) (xy 228.6 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e7fd837-d41a-4220-80f8-0693cda575c6")
-	)
-	(wire
-		(pts
 			(xy 229.87 102.87) (xy 229.87 110.49)
 		)
 		(stroke
@@ -4909,16 +4818,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 157.48) (xy 228.6 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f5613d0-e550-4cd6-8c26-159a6451694e")
-	)
-	(wire
-		(pts
 			(xy 99.06 190.5) (xy 99.06 193.04)
 		)
 		(stroke
@@ -4969,16 +4868,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 148.59) (xy 219.71 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "565ff003-cc38-4572-9de8-ed03ca00463c")
-	)
-	(wire
-		(pts
 			(xy 271.78 82.55) (xy 294.64 82.55)
 		)
 		(stroke
@@ -4996,6 +4885,16 @@
 			(type default)
 		)
 		(uuid "58519150-e446-4e70-be6b-2d66708cb922")
+	)
+	(wire
+		(pts
+			(xy 179.07 97.79) (xy 152.4 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "588b1c09-7387-4628-b931-bc159f217fd8")
 	)
 	(wire
 		(pts
@@ -6029,16 +5928,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 148.59) (xy 228.6 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8343231-ebfb-4d5c-9a5c-1790218b4ba1")
-	)
-	(wire
-		(pts
 			(xy 246.38 39.37) (xy 254 39.37)
 		)
 		(stroke
@@ -6099,7 +5988,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 148.59) (xy 228.6 148.59)
+			(xy 219.71 148.59) (xy 237.49 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6109,7 +5998,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 48.26) (xy 228.6 48.26)
+			(xy 219.71 48.26) (xy 237.49 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6169,13 +6058,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 48.26) (xy 237.49 48.26)
+			(xy 152.4 121.92) (xy 161.29 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "afd5a4da-ff64-4e8d-b8a0-68dc8f59f9af")
+		(uuid "b112d599-c51e-47ab-8dda-7f04c7fc44e6")
 	)
 	(wire
 		(pts
@@ -6186,6 +6075,16 @@
 			(type default)
 		)
 		(uuid "b1a23227-37c9-428f-b2f6-9153bf707642")
+	)
+	(wire
+		(pts
+			(xy 152.4 115.57) (xy 152.4 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1d1b525-d9fd-4b25-aa3c-a5dfce91fa39")
 	)
 	(wire
 		(pts
@@ -6386,16 +6285,6 @@
 			(type default)
 		)
 		(uuid "bd3d7b0b-2708-45ff-9482-335757b2dd1f")
-	)
-	(wire
-		(pts
-			(xy 228.6 45.72) (xy 228.6 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd78011e-6906-45b0-a009-9c454c1eba6a")
 	)
 	(wire
 		(pts
@@ -7039,6 +6928,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 97.79) (xy 152.4 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f46121be-eee3-4f77-a908-845fbec01ee4")
+	)
+	(wire
+		(pts
 			(xy 191.77 121.92) (xy 196.85 121.92)
 		)
 		(stroke
@@ -7089,7 +6988,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 39.37) (xy 228.6 39.37)
+			(xy 219.71 39.37) (xy 237.49 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7997,142 +7896,6 @@
 			(project "BitaxeNajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
 					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 228.6 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0722fcdf-7845-48de-ba1d-ccf080e149ec")
-		(property "Reference" "C60"
-			(at 234.696 42.418 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10uF"
-			(at 234.696 44.704 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "GRM188R61E106KA73D"
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" "490-18214-1-ND"
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C344022"
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 228.6 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "721fd6cb-8416-4974-8620-8fed067d83bc")
-		)
-		(pin "2"
-			(uuid "d8e0a3c9-9e9e-41e3-bf0f-a336af67ec14")
-		)
-		(instances
-			(project "BitaxeNajaDuo"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -10043,6 +9806,121 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 152.4 113.03 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3318fd9c-5efd-4b38-baca-ce1c48bb97d7")
+		(property "Reference" "R74"
+			(at 147.066 112.268 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 148.082 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 152.4 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 152.4 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "RC0402FR-071KL"
+			(at 152.4 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" "311-1.00KLRCT-ND"
+			(at 152.4 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 152.4 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "db31c0d4-5f2b-466d-8d32-7ea4373aba2c")
+		)
+		(pin "1"
+			(uuid "b64f1545-e0b1-4208-a7b2-e765a3fe45fb")
+		)
+		(instances
+			(project "BitaxeNajaDuo"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
+					(reference "R74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 218.44 207.01 270)
 		(mirror x)
@@ -10571,121 +10449,6 @@
 			(project "BitaxeNajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
 					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 152.4 113.03 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3318fd9c-5efd-4b38-baca-ce1c48bb97d7")
-		(property "Reference" "R74"
-			(at 147.066 112.268 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 148.082 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 152.4 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 152.4 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "RC0402FR-071KL"
-			(at 152.4 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" "311-1.00KLRCT-ND"
-			(at 152.4 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 152.4 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "db31c0d4-5f2b-466d-8d32-7ea4373aba2c")
-		)
-		(pin "1"
-			(uuid "b64f1545-e0b1-4208-a7b2-e765a3fe45fb")
-		)
-		(instances
-			(project "BitaxeNajaDuo"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -16942,142 +16705,6 @@
 			(project "BitaxeNajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
 					(reference "C97")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 228.6 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e590ef7f-0aaf-4bc5-b0b3-36af12d39a82")
-		(property "Reference" "C55"
-			(at 234.696 151.638 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10uF"
-			(at 234.696 153.924 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "GRM188R61E106KA73D"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" "490-18214-1-ND"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C344022"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a9339a7-303e-4762-9aaf-3a849f9226a5")
-		)
-		(pin "2"
-			(uuid "58a4fa7c-e119-4f89-9a22-e4a0bbba80dc")
-		)
-		(instances
-			(project "BitaxeNajaDuo"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/5053a6d5-ae8d-4ae0-9f6e-0d65e80da719"
-					(reference "C55")
 					(unit 1)
 				)
 			)

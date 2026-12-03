@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "4500fc77-0964-4ee4-8f0e-70e321725017")
 	(paper "A4")
 	(title_block
@@ -384,6 +384,160 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0.762 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "r resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_US_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:BSS138"
 			(pin_names
 				(offset 0)
@@ -685,160 +839,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Small_US"
-			(pin_numbers
-				(hide yes)
+	)
+	(text "Fans are controlled by the ESP32.\nFAN_PWM_N (GPIO14) is inverted: high turns Q1 on\nand pulls FAN_PWM low. R75 holds Q1 off while the\nESP32 is in reset, so the fans default to full speed.\nFAN_TACH is open collector, pulled to 3V3 by R31,\nand read on GPIO12 through R76."
+		(exclude_from_sim no)
+		(at 208.28 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0.762 0.508 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "R_Small_US"
-				(at 0.762 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor, small US symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "r resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Small_US_1_1"
-				(polyline
-					(pts
-						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+			(justify left)
 		)
+		(uuid "5b846c9e-f925-475b-b50c-09ce2b4b425f")
 	)
 	(junction
 		(at 266.7 109.22)
@@ -859,10 +870,10 @@
 		(uuid "2db2fc15-6b26-4376-94ba-759301605bb5")
 	)
 	(junction
-		(at 264.16 104.14)
+		(at 240.03 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42309d6b-768b-4cf7-bd37-fc90e9ecd0ec")
+		(uuid "3975865a-b49e-452a-a574-55f0b77877c1")
 	)
 	(junction
 		(at 264.16 101.6)
@@ -871,10 +882,10 @@
 		(uuid "42ed5584-29b6-4eaa-8ce7-51da2b3cde0e")
 	)
 	(junction
-		(at 228.6 120.65)
+		(at 223.52 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "48fe3d64-2d77-4d01-8766-ac250dc4e776")
+		(uuid "54edc8c5-58dc-4b7e-8ff9-c8fd106b5a5f")
 	)
 	(junction
 		(at 264.16 109.22)
@@ -889,46 +900,32 @@
 		(uuid "5b6bcacd-3e51-4180-aa72-4da4ebc47d64")
 	)
 	(junction
-		(at 255.27 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7552ad62-910d-4aa4-b651-0227a16ae539")
-	)
-	(junction
-		(at 255.27 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98bbed51-ac0c-493e-8ccd-7f8850a81a68")
-	)
-	(junction
-		(at 255.27 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae06d012-85a1-4eb1-8c32-840a76b791ed")
-	)
-	(junction
 		(at 264.16 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0b46449-91fb-4375-a1ce-ed5c24ef9264")
 	)
 	(junction
-		(at 228.6 106.68)
+		(at 223.52 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b36a6c9f-db69-429f-9c95-9cb6ccf37c40")
+		(uuid "ce637229-e457-4c95-bbdb-0935df4bc423")
 	)
 	(junction
-		(at 255.27 104.14)
+		(at 200.66 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d6133489-bd63-4aa4-9fcb-c3a8b4d7e8e3")
+		(uuid "e61613e7-0191-47e7-9bca-033592796bec")
 	)
 	(junction
 		(at 262.89 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe46bf1a-4670-4796-ab6e-448a2710f5fe")
+	)
+	(no_connect
+		(at 273.05 104.14)
+		(uuid "82e83c35-086f-400f-af94-f6ae45d6ed0e")
 	)
 	(wire
 		(pts
@@ -952,7 +949,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 109.22) (xy 255.27 109.22)
+			(xy 243.84 109.22) (xy 264.16 109.22)
 		)
 		(stroke
 			(width 0)
@@ -969,16 +966,6 @@
 			(type default)
 		)
 		(uuid "2309b35a-e358-4e42-97ff-70d2bd3094ef")
-	)
-	(wire
-		(pts
-			(xy 228.6 106.68) (xy 255.27 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2605110b-7168-4518-ab51-1756d8575f34")
 	)
 	(wire
 		(pts
@@ -1072,7 +1059,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 104.14) (xy 255.27 104.14)
+			(xy 195.58 104.14) (xy 264.16 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1082,7 +1069,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 120.65) (xy 243.84 120.65)
+			(xy 219.71 120.65) (xy 243.84 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1102,6 +1089,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 104.14) (xy 190.5 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65b513f2-47d8-4a28-a1b1-5f06adf90428")
+	)
+	(wire
+		(pts
 			(xy 194.31 78.74) (xy 200.66 78.74)
 		)
 		(stroke
@@ -1112,6 +1109,26 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 95.25) (xy 228.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fac8035-733e-4f67-9830-35d2ed301930")
+	)
+	(wire
+		(pts
+			(xy 236.22 100.33) (xy 223.52 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7deb2331-30f9-4b75-93c8-ab6dbc7aa8c0")
+	)
+	(wire
+		(pts
 			(xy 57.15 72.39) (xy 68.58 72.39)
 		)
 		(stroke
@@ -1119,16 +1136,6 @@
 			(type default)
 		)
 		(uuid "813382b8-c672-4795-82a4-0267f3aa52a5")
-	)
-	(wire
-		(pts
-			(xy 240.03 101.6) (xy 255.27 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "822438a5-97d3-406f-bf1f-129683f0b509")
 	)
 	(wire
 		(pts
@@ -1172,13 +1179,13 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 106.68) (xy 262.89 106.68)
+			(xy 223.52 100.33) (xy 217.17 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a28be971-7f20-47ab-9870-41041c9aa389")
+		(uuid "a5aee0db-4db9-4e01-9297-97a093854bfe")
 	)
 	(wire
 		(pts
@@ -1232,27 +1239,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 104.14) (xy 264.16 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bce13206-26cf-4adc-836e-8a91236ea0bf")
-	)
-	(wire
-		(pts
-			(xy 219.71 120.65) (xy 228.6 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bde3dbbb-b3f3-4fa1-833f-a4f79f211e81")
-	)
-	(wire
-		(pts
-			(xy 255.27 101.6) (xy 264.16 101.6)
+			(xy 240.03 101.6) (xy 264.16 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1262,7 +1249,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 106.68) (xy 228.6 106.68)
+			(xy 219.71 106.68) (xy 262.89 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1272,23 +1259,13 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 104.14) (xy 273.05 104.14)
+			(xy 236.22 90.17) (xy 240.03 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8307f27-548d-421b-bebc-b0e0dc8b9d07")
-	)
-	(wire
-		(pts
-			(xy 228.6 106.68) (xy 228.6 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9f73fab-1665-450a-966f-8fef81c4c113")
+		(uuid "cb173bcf-0e55-4585-b12c-3f1106c7b49e")
 	)
 	(wire
 		(pts
@@ -1312,16 +1289,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 109.22) (xy 264.16 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df216aa6-cca6-4778-b834-368d3d1884a2")
-	)
-	(wire
-		(pts
 			(xy 264.16 101.6) (xy 273.05 101.6)
 		)
 		(stroke
@@ -1340,95 +1307,15 @@
 		)
 		(uuid "e4b205b9-5fb9-4013-a329-458eef892758")
 	)
-	(wire
-		(pts
-			(xy 228.6 115.57) (xy 228.6 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc284dbc-fed0-4a7d-b051-4a2e8cff7b6e")
-	)
-	(text "Fans are controlled by the ESP32.\nFAN_PWM_N (GPIO14) is inverted: high turns Q1 on\nand pulls FAN_PWM low. R75 holds Q1 off while the\nESP32 is in reset, so the fans default to full speed.\nFAN_TACH is open collector, pulled to 3V3 by R31,\nand read on GPIO12 through R76."
-		(exclude_from_sim no)
-		(at 208.28 62.23 0)
+	(label "GND"
+		(at 257.81 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "5b846c9e-f925-475b-b50c-09ce2b4b425f")
-	)
-	(wire
-		(pts
-			(xy 236.22 90.17) (xy 240.03 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb173bcf-0e55-4585-b12c-3f1106c7b49e")
-	)
-	(junction
-		(at 240.03 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3975865a-b49e-452a-a574-55f0b77877c1")
-	)
-	(wire
-		(pts
-			(xy 217.17 95.25) (xy 228.6 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fac8035-733e-4f67-9830-35d2ed301930")
-	)
-	(junction
-		(at 223.52 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce637229-e457-4c95-bbdb-0935df4bc423")
-	)
-	(hierarchical_label "FAN_PWM_N"
-		(shape input)
-		(at 217.17 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "67664b3c-19a9-42f5-bbd5-eba6585ded1a")
-	)
-	(wire
-		(pts
-			(xy 236.22 100.33) (xy 223.52 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7deb2331-30f9-4b75-93c8-ab6dbc7aa8c0")
-	)
-	(wire
-		(pts
-			(xy 223.52 100.33) (xy 217.17 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5aee0db-4db9-4e01-9297-97a093854bfe")
-	)
-	(junction
-		(at 223.52 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54edc8c5-58dc-4b7e-8ff9-c8fd106b5a5f")
+		(uuid "0b5d73ab-7511-4b56-820c-1238e4334ce2")
 	)
 	(label "GND"
 		(at 217.17 100.33 0)
@@ -1439,43 +1326,6 @@
 			(justify left bottom)
 		)
 		(uuid "1d1b68c8-7ff4-41fd-95ca-a736ed8c0c02")
-	)
-	(junction
-		(at 200.66 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e61613e7-0191-47e7-9bca-033592796bec")
-	)
-	(wire
-		(pts
-			(xy 187.96 104.14) (xy 190.5 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65b513f2-47d8-4a28-a1b1-5f06adf90428")
-	)
-	(hierarchical_label "FAN_TACH_MCU"
-		(shape output)
-		(at 187.96 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1e39d2b4-2b7a-49eb-a3ad-56764fed29df")
-	)
-	(label "GND"
-		(at 257.81 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0b5d73ab-7511-4b56-820c-1238e4334ce2")
 	)
 	(label "GND"
 		(at 68.58 72.39 180)
@@ -1601,6 +1451,17 @@
 			)
 		)
 	)
+	(hierarchical_label "FAN_TACH_MCU"
+		(shape output)
+		(at 187.96 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e39d2b4-2b7a-49eb-a3ad-56764fed29df")
+	)
 	(hierarchical_label "3V3"
 		(shape input)
 		(at 57.15 57.15 180)
@@ -1611,6 +1472,17 @@
 			(justify right)
 		)
 		(uuid "2a182721-8f45-4780-9d0c-06896e044a58")
+	)
+	(hierarchical_label "FAN_PWM_N"
+		(shape input)
+		(at 217.17 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67664b3c-19a9-42f5-bbd5-eba6585ded1a")
 	)
 	(hierarchical_label "12V"
 		(shape input)
@@ -1771,132 +1643,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 240.03 86.36 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "76647c0d-1036-4e8c-9ea3-a06417c51e9a")
-		(property "Reference" "R30"
-			(at 241.554 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 241.554 87.376 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "RC0402JR-0710KL"
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" "311-10KJRCT-ND"
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 240.03 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b7992896-d6ee-46be-ab66-3786717453ee")
-		)
-		(pin "1"
-			(uuid "03aa5853-5729-4335-839e-2d4973f4185c")
-		)
-		(instances
-			(project "BitaxeNajaDuo"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
 		(at 223.52 97.79 0)
 		(mirror x)
 		(unit 1)
@@ -2023,6 +1769,132 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
+		(at 240.03 86.36 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76647c0d-1036-4e8c-9ea3-a06417c51e9a")
+		(property "Reference" "R30"
+			(at 241.554 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 241.554 87.376 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "RC0402JR-0710KL"
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" "311-10KJRCT-ND"
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" ""
+			(at 240.03 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b7992896-d6ee-46be-ab66-3786717453ee")
+		)
+		(pin "1"
+			(uuid "03aa5853-5729-4335-839e-2d4973f4185c")
+		)
+		(instances
+			(project "BitaxeNajaDuo"
+				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
 		(at 193.04 104.14 90)
 		(unit 1)
 		(body_style 1)
@@ -2139,134 +2011,6 @@
 			(project "BitaxeNajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
 					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS138")
-		(at 233.68 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e73cb19e-ccd1-4762-9359-a234949aab56")
-		(property "Reference" "Q1"
-			(at 232.41 89.535 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 232.41 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "BSS138"
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" ""
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C7420339"
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 233.68 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "afa531ac-4c2a-48e1-a7be-46a376298f97")
-		)
-		(pin "2"
-			(uuid "11618590-00a6-421d-8a64-aea820e7b8e2")
-		)
-		(pin "1"
-			(uuid "b33ea5ac-7036-47e5-98dc-6f4f98c9638d")
-		)
-		(instances
-			(project "BitaxeNajaDuo"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
-					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -2402,128 +2146,6 @@
 			(project "BitaxeNajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
 					(reference "C116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 260.35 106.68 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aec6f354-6970-403f-914a-e3eac81435b4")
-		(property "Reference" "J7"
-			(at 259.08 98.044 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 254.508 112.776 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "bitaxe:470531000"
-			(at 260.35 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 260.35 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DK" "WM4330-ND"
-			(at 260.35 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "0470531000"
-			(at 260.35 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
-			(at 260.35 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "66088950-21c3-4ece-a949-b41377caecf2")
-		)
-		(pin "3"
-			(uuid "0be98634-6fdd-43d0-a484-cb89ecdbd26d")
-		)
-		(pin "2"
-			(uuid "8b91d5cd-1da0-4f9d-8614-44f5aacfeee2")
-		)
-		(pin "1"
-			(uuid "6bd752d5-7dcf-49a1-9553-d5f30241cd78")
-		)
-		(instances
-			(project "BitaxeNajaDuo"
-				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
-					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -2882,8 +2504,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 228.6 113.03 0)
+		(lib_id "Transistor_FET:BSS138")
+		(at 233.68 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2891,9 +2513,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f265a769-90bf-4661-915f-65606dca0c87")
-		(property "Reference" "C41"
-			(at 230.632 108.204 90)
+		(uuid "e73cb19e-ccd1-4762-9359-a234949aab56")
+		(property "Reference" "Q1"
+			(at 232.41 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2903,8 +2525,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
-			(at 232.664 112.014 90)
+		(property "Value" "BSS138"
+			(at 232.41 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2914,8 +2536,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 228.6 113.03 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2925,8 +2547,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 228.6 113.03 0)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2936,8 +2558,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 228.6 113.03 0)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2947,18 +2569,8 @@
 				)
 			)
 		)
-		(property "Voltage" "25V"
-			(at 232.664 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTNO" "GRM188R61E106KA73D"
-			(at 228.6 113.03 0)
+		(property "PARTNO" "BSS138"
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2968,8 +2580,8 @@
 				)
 			)
 		)
-		(property "DK" "490-18214-1-ND"
-			(at 228.6 113.03 0)
+		(property "DK" ""
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2979,8 +2591,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C344022"
-			(at 228.6 113.03 90)
+		(property "LCSC" "C7420339"
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2991,7 +2603,7 @@
 			)
 		)
 		(property "Mouser" ""
-			(at 228.6 113.03 90)
+			(at 233.68 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3001,16 +2613,19 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "989ea682-453e-4267-a892-023b110c8f31")
+		(pin "3"
+			(uuid "afa531ac-4c2a-48e1-a7be-46a376298f97")
 		)
 		(pin "2"
-			(uuid "a8b04b88-b36c-4176-869f-63392e09eb0c")
+			(uuid "11618590-00a6-421d-8a64-aea820e7b8e2")
+		)
+		(pin "1"
+			(uuid "b33ea5ac-7036-47e5-98dc-6f4f98c9638d")
 		)
 		(instances
 			(project "BitaxeNajaDuo"
 				(path "/61fe8d2c-9301-4ad9-8caf-c47acfa835b0/edab3562-ad75-4c4e-afab-a1841dcf5714"
-					(reference "C41")
+					(reference "Q1")
 					(unit 1)
 				)
 			)

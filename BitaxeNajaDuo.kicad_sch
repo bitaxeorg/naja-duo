@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "61fe8d2c-9301-4ad9-8caf-c47acfa835b0")
 	(paper "A4")
 	(title_block
@@ -106,6 +106,7 @@
 					)
 				)
 			)
+			(symbol "Fiducial_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "Mechanical:MountingHole_Pad"
@@ -645,6 +646,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 151.13) (xy 195.58 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "577fc07d-8b66-4820-aa75-a081c188d345")
+	)
+	(wire
+		(pts
 			(xy 154.94 66.04) (xy 173.99 66.04)
 		)
 		(stroke
@@ -662,6 +673,26 @@
 			(type default)
 		)
 		(uuid "5974f6db-1a8a-4712-85ca-c81a08cefab6")
+	)
+	(wire
+		(pts
+			(xy 123.19 151.13) (xy 195.58 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d3a075f-7a5c-4b7d-abc2-165a1fbac460")
+	)
+	(wire
+		(pts
+			(xy 191.77 147.32) (xy 191.77 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c4e3543-5b3e-433e-b237-41a4f0c9e178")
 	)
 	(wire
 		(pts
@@ -765,6 +796,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 147.32) (xy 191.77 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f1076d-c255-4deb-8655-058d3ee12a36")
+	)
+	(wire
+		(pts
 			(xy 90.17 100.33) (xy 102.87 100.33)
 		)
 		(stroke
@@ -772,6 +813,16 @@
 			(type default)
 		)
 		(uuid "8ea799b9-5d6c-43e5-b6ed-04a21a53d916")
+	)
+	(wire
+		(pts
+			(xy 123.19 143.51) (xy 123.19 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "937b0038-b058-44d1-ae35-c9dbbd89d900")
 	)
 	(wire
 		(pts
@@ -875,6 +926,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 143.51) (xy 125.73 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce00171b-1641-4a9b-9cbd-f44f1b3b6641")
+	)
+	(wire
+		(pts
 			(xy 58.42 48.26) (xy 62.23 48.26)
 		)
 		(stroke
@@ -972,66 +1033,6 @@
 			(type default)
 		)
 		(uuid "fe6f5285-3ae3-4e62-be59-df6277152629")
-	)
-	(wire
-		(pts
-			(xy 123.19 143.51) (xy 123.19 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "937b0038-b058-44d1-ae35-c9dbbd89d900")
-	)
-	(wire
-		(pts
-			(xy 123.19 151.13) (xy 195.58 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d3a075f-7a5c-4b7d-abc2-165a1fbac460")
-	)
-	(wire
-		(pts
-			(xy 195.58 151.13) (xy 195.58 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "577fc07d-8b66-4820-aa75-a081c188d345")
-	)
-	(wire
-		(pts
-			(xy 125.73 143.51) (xy 125.73 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce00171b-1641-4a9b-9cbd-f44f1b3b6641")
-	)
-	(wire
-		(pts
-			(xy 125.73 147.32) (xy 191.77 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85f1076d-c255-4deb-8655-058d3ee12a36")
-	)
-	(wire
-		(pts
-			(xy 191.77 147.32) (xy 191.77 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c4e3543-5b3e-433e-b237-41a4f0c9e178")
 	)
 	(label "3V3"
 		(at 90.17 120.65 0)
@@ -4500,7 +4501,7 @@
 				texF5av/B84WTRy1faKWs9NbL8k7pWAIktIXbc08NwgOGKRAVh2sPmh5GhtRqW68jIJkSDCdsv4A
 				y2+tVtMFEA==|
 			)
-			(checksum "096FCC0C3A1C231B7CEB74A3445AB2D2")
+			(checksum "B60CEF5363C0D57AE8E6B745A4DB6DE3")
 		)
 	)
 )
